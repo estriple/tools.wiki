@@ -11,3 +11,7 @@
 브랜치와 머지 히스토리 그래프
 
 `git log --pretty=format:"%h %s" --graph`
+
+최근 2주간의 변경 이력
+
+`git log --since=2.weeks`
