@@ -1,4 +1,13 @@
 ## 유용한 명령어
 
-### 특정 로컬경로 로그 확인
+특정 로컬경로 로그 요약 확인
+
 `git log --stat --로컬경로`
+
+리스트형 로그
+
+`git log --pretty=format:"%h - %an, %ar : %s"`
+
+브랜치와 머지 히스토리 그래프
+
+`git log --pretty=format:"%h %s" --graph`
