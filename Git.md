@@ -4,7 +4,7 @@
 
 `git log --stat --로컬경로`
 
-리스트형 로그 포맷 변경
+로그 리스트형 포맷 적용
 
 `git log --pretty=format:"%h - %an, %ar : %s"`
 
