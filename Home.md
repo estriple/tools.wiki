@@ -3,4 +3,4 @@ Welcome to the tools wiki!
 
 ### Elastic Stack
 
-### Other Links
+### Other Links(https://github.com/estriple/tools/wiki/Links)
