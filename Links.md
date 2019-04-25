@@ -29,4 +29,4 @@ Latin Abbreviations (https://en.wikipedia.org/wiki/List_of_Latin_abbreviations)
 메타데이터 표준 포맷 관련 (https://underwater.kr/info/38154)
 * EXIF: Exchangeable image file format
 * XMP: Extensible Metadata Platform from Adobe
-* IPTC: International Press Telecommunications Council
+* IPTC: International Press Telecommunications Council (https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata)
