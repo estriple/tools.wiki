@@ -30,3 +30,4 @@ Latin Abbreviations (https://en.wikipedia.org/wiki/List_of_Latin_abbreviations)
 * EXIF: Exchangeable image file format
 * XMP: Extensible Metadata Platform from Adobe
 * IPTC: International Press Telecommunications Council (https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata)
+  Headline v Title v Caption (https://www.sritch.com/lightroom/headline-caption-title.html)
