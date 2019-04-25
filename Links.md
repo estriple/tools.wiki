@@ -24,3 +24,9 @@ Latin Abbreviations (https://en.wikipedia.org/wiki/List_of_Latin_abbreviations)
   * q.v. (quod vide) means "which to see" and is written after term or phrase that should be looked up elsewhere in the   current document
   * ibid. (ibidem) means "in the same place" and is used in citations to refer to a previously listed work
   * vs. or v.  (versus) means "against"
+
+### Meta Data
+메타데이터 표준 포맷 관련 (https://underwater.kr/info/38154)
+* EXIF: Exchangeable image file format
+* XMP: Extensible Metadata Platform from Adobe
+* IPTC: International Press Telecommunications Council
