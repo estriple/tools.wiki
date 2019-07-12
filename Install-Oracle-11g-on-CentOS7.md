@@ -4,7 +4,6 @@
 check swap memory
 
     ]$ sudo free 
-
     [sudo] password for fororacle:
 
     total        used        free      shared  buff/cache   available
