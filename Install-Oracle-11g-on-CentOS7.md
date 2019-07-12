@@ -245,3 +245,5 @@ make linux user for install
 Install Oracle Product 
 
     [oracle@ ~]$ ./runInstaller -silent -ignorePrereq -responseFile /app/oracle/database/response/db_install.rsp
+
+[참고링크](https://leegaworld.tistory.com/?page=3)
