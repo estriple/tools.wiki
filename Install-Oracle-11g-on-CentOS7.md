@@ -242,4 +242,6 @@ make linux user for install
     Line 147 oracle.install.db.OPER_GROUP=oper
     Line 385 DECLINE_SECURITY_UPDATES=true
 
+Install Oracle Product 
 
+    [oracle@ ~]$ ./runInstaller -silent -ignorePrereq -responseFile /app/oracle/database/response/db_install.rsp
