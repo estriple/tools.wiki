@@ -18,7 +18,7 @@ check swap config
     ResourceDisk.SwapSizeMB=0
     ResourceDisk.MountOptions=None
 
-edit swap config to enable swap
+edit swap config to enable swap  
 
     # Create and use swapfile on resource disk.
     ResourceDisk.EnableSwap=y
@@ -26,4 +26,6 @@ edit swap config to enable swap
     # Size of the swapfile.
     ResourceDisk.SwapSizeMB=4096
 
-    
+restart waagent(Linux Agent) [Link to Document of Azure](https://docs.microsoft.com/ko-kr/azure/virtual-machines/extensions/update-linux-agent)
+
+    ]$ sudo service waagent restart
