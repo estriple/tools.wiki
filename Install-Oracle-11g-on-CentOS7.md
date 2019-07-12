@@ -29,3 +29,11 @@ edit swap config to enable swap
 restart waagent(Linux Agent) [Link to Document of Azure](https://docs.microsoft.com/ko-kr/azure/virtual-machines/extensions/update-linux-agent)
 
     ]$ sudo service waagent restart
+
+check swap memory enabled
+ 
+    ]$ sudo free
+    total        used        free      shared  buff/cache   available
+    Mem:        4028540      333788      216236       58324     3478516     3278492
+    Swap:       4194300           0     4194300
+
