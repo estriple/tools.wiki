@@ -37,3 +37,7 @@ check swap memory enabled
     Mem:        4028540      333788      216236       58324     3478516     3278492
     Swap:       4194300           0     4194300
 
+or check swap memory enabled 
+
+    ]$ sudo dmesg | grep swap
+    [174022.619195] Adding 4194300k swap on /mnt/resource/swapfile.  Priority:-1 extents:9 across:4636668k FS
