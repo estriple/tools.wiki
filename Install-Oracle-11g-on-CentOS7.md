@@ -140,3 +140,106 @@ check the required linux package [CentOS Package Check](https://webdir.tistory.c
         ---> Package ksh.x86_64 0:20120801-139.el7 will be installed
         --> Finished Dependency Resolution
 
+make linux user for install 
+
+    ]$ sudo groupadd oinstall
+    ]$ sudo groupadd dba
+    ]$ sudo useradd -g oinstall -G dba oracle
+
+
+    ]$ sudo vi /etc/sysctl.conf
+    # sysctl settings are defined through files in
+    # /usr/lib/sysctl.d/, /run/sysctl.d/, and /etc/sysctl.d/.
+
+    ]$ sudo vi /etc/sysctl.d/99-sysctl.conf
+
+    ]$ sudo cp  /etc/sysctl.d/99-sysctl.conf sysctl.conf
+
+    ]$ sudo vi /etc/sysctl.d/sysctl.conf
+
+        # sysctl settings are defined through files in
+        # /usr/lib/sysctl.d/, /run/sysctl.d/, and /etc/sysctl.d/.
+        #
+        # Vendors settings live in /usr/lib/sysctl.d/.
+        # To override a whole file, create a new file with the same in
+        # /etc/sysctl.d/ and put new settings there. To override
+        # only specific settings, add a file with a lexically later
+        # name in /etc/sysctl.d/ and put new settings there.
+        #
+        # For more information, see sysctl.conf(5) and sysctl.d(5).
+        kernel.shmall = 2097152
+        kernel.shmmax = 536870912
+        kernel.shmmni = 4096
+        fs.aio-max-nr = 1048576
+        fs.file-max = 6815744
+        kernel.sem = 250 32000 100 128
+        net.ipv4.ip_local_port_range = 9000 65500
+        net.core.rmem_default = 262144
+        net.core.rmem_max = 4194304
+        net.core.wmem_default = 262144
+
+    ]$ sudo sysctl -p
+
+
+
+
+    [root@OTS ~]# vi /etc/security/limits.conf
+
+    oracle  soft    nproc   2047
+    oracle  hard    nproc   16384
+    oracle  soft    nofile  1024
+    oracle  hard    nofile  65536
+
+
+    [root@OTS ~]# vi /etc/pam.d/login
+    session required pam_limits.so
+
+
+    ]$ sudo vi /etc/hosts
+    # 추가
+    52.183.0.149 TestForOracleInstall
+
+    ]$ su - oracle
+
+    [oracle@ ~]$ vi .bash_profile
+
+    export ORACLE_BASE=/app/oracle
+    export ORACLE_HOME=$ORACLE_BASE/product/11.2.0/db_1
+    export ORACLE_SID=xe
+    export ORACLE_TERM=xterm
+    export PATH=/usr/sbin:$PATH
+    export PATH=$PATH:$ORACLE_HOME/bin
+    export LD_LIBRARY_PATH=$ORACLE_HOME/lib:/lib:/usr/lib:/usr/local/lib
+    export CLASSPATH=$ORACLE_HOME/JRE:$ORACLE_HOME/jlib:$ORACLE_HOME/rdbms/jlib
+
+    [oracle@ ~]$ source .bash_profile
+
+    [oracle@ ~]$ exit
+
+    ]$ sudo mkdir -p /app/oracle/product/11.2.0/db_1
+    ]$ sudo chown -R oracle:oinstall /app
+    ]$ sudo chmod -R 775 /app
+
+    ]$ sudo mv ./database /app/oracle/
+    ]$ sudo chown -R  oracle:oinstall ./database
+
+
+    [oracle@ ~]$ cd /app/oracle/database/response
+
+    [oracle@ ~]$ vi db_install.rsp
+
+
+    [oracle@OTS ~]$ vi db_install.rsp
+
+    Line 29 oracle.install.option=INSTALL_DB_SWONLY
+    Line 42 UNIX_GROUP_NAME=oinstall
+    Line 49 INVENTORY_LOCATION=app/oraInventory
+    Line 78 SELECTED_LANGUAGES=en,ko
+    Line 83 ORACLE_HOME=app/oracle/product/11.2.0/db_1
+    Line 88 ORACLE_BASE=app/oracle
+    Line 99 oracle.install.db.InstallEdition=EE
+    Line 142 oracle.install.db.DBA_GROUP=dba
+    Line 147 oracle.install.db.OPER_GROUP=oper
+    Line 385 DECLINE_SECURITY_UPDATES=true
+
+
