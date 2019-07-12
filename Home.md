@@ -6,7 +6,7 @@ Welcome to the tools wiki!
 ### [Oracle11g on CentOS7](https://github.com/estriple/tools/wiki/Install-Oracle-11g-on-CentOS7)
 
 
-### [Other Links] (https://github.com/estriple/tools/wiki/Links)
+### [Other Links](https://github.com/estriple/tools/wiki/Links)
 
 
 
