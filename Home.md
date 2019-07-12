@@ -3,7 +3,7 @@ Welcome to the tools wiki!
 
 ### Elastic Stack
 
-### Oracle11g on CentOS7
+### Oracle11g on CentOS7[ Install](https://github.com/estriple/tools/wiki/Install-Oracle-11g-on-CentOS7)
 
 
 ### Other Links(https://github.com/estriple/tools/wiki/Links)
