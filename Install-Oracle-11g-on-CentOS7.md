@@ -43,7 +43,7 @@ or check swap memory enabled
     [174022.619195] Adding 4194300k swap on /mnt/resource/swapfile.  Priority:-1 extents:9 across:4636668k FS
 
 
-check the required linux package [CentOS Package Check](https://webdir.tistory.com/104)
+check the required linux package [CentOS Package Check](https://webdir.tistory.com/104), [required package](https://puttico.tistory.com/119?category=601216)
 
     rpm -qa
 
@@ -278,3 +278,9 @@ Install Oracle Product
     [oracle@ ~]$ ./runInstaller -silent -ignorePrereq -responseFile /app/oracle/database/response/db_install.rsp
 
 [참고링크](https://leegaworld.tistory.com/?page=3)
+
+
+
+
+]$ cd product/11.2.0/db_1/
+]$ sudo ./root.sh
