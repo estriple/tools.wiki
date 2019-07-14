@@ -282,5 +282,10 @@ Install Oracle Product
 
 
 
-]$ cd product/11.2.0/db_1/
-]$ sudo ./root.sh
+	]$ cd product/11.2.0/db_1/
+	]$ sudo ./root.sh
+
+	~]$ sqlplus /nolog
+	SQL> conn sys/ as sysdba
+	Enter password:password
+
