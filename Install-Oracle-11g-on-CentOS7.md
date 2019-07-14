@@ -139,6 +139,37 @@ check the required linux package [CentOS Package Check](https://webdir.tistory.c
         --> Running transaction check
         ---> Package ksh.x86_64 0:20120801-139.el7 will be installed
         --> Finished Dependency Resolution
+       
+	]$ sudo yum -y install unixODBC
+	[sudo] password for fororacle:
+	Loaded plugins: fastestmirror, langpacks
+	Loading mirror speeds from cached hostfile
+	Resolving Dependencies
+	--> Running transaction check
+	---> Package unixODBC.x86_64 0:2.3.1-11.el7 will be installed
+	--> Processing Dependency: libltdl.so.7()(64bit) for package: unixODBC-2.3.1-11.el7.x86_64
+	--> Running transaction check
+	---> Package libtool-ltdl.x86_64 0:2.4.2-22.el7_3 will be installed
+	--> Finished Dependency Resolution
+
+	]$ sudo yum -y install unixODBC-devel
+	Loaded plugins: fastestmirror, langpacks
+	Loading mirror speeds from cached hostfile
+	Resolving Dependencies
+	--> Running transaction check
+	---> Package unixODBC-devel.x86_64 0:2.3.1-11.el7 will be installed
+	--> Finished Dependency Resolution
+
+	]$ sudo yum -y install binutils
+	[sudo] password for fororacle:
+	Loaded plugins: fastestmirror, langpacks
+	Loading mirror speeds from cached hostfile
+	Resolving Dependencies
+	--> Running transaction check
+	---> Package binutils.x86_64 0:2.27-28.base.el7_5.1 will be updated
+	---> Package binutils.x86_64 0:2.27-34.base.el7 will be an update
+	--> Finished Dependency Resolution
+
 
 make linux user for install 
 
