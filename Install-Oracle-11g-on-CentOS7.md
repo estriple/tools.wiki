@@ -290,3 +290,26 @@ Install Oracle Product
 	Enter password:password
 
     ~]$ mkdir /app/oracle/admin/orcl/adump
+
+
+
+
+
+	CREATE DATABASE xe
+	controlfile reuse   
+	datafile '/app/oracle/oradata/xe/system01.dbf' size 300m reuse  
+	autoextend on next 10m maxsize 1024m extent management local  sysaux   
+	datafile '/app/oracle/oradata/xe/sysaux01.dbf' size 120m reuse
+	autoextend on next 10m maxsize 1024m
+	default temporary tablespace temp 
+	tempfile '/app/oracle/oradata/xe/temp01.dbf' size 50m reuse
+	undo tablespace undotbs1 
+	datafile '/app/oracle/oradata/xe/undotbs01.dbf' size 200m reuse
+	autoextend on next 10m maxsize 1024m
+	character set WE8ISO8859P1 
+	national character set AL16UTF16 
+	logfile 
+	group 1 ('/app/oracle/oradata/xe/redolog01.log') size 10m reuse,
+	group 2 ('/app/oracle/oradata/xe/redolog02.log') size 10m reuse
+	user sys identified by password       
+	user system identified by password;    
