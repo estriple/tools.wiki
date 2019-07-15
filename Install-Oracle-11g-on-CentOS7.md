@@ -289,3 +289,4 @@ Install Oracle Product
 	SQL> conn sys/ as sysdba
 	Enter password:password
 
+    ~]$ mkdir /app/oracle/admin/orcl/adump
