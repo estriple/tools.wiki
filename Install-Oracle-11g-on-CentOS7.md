@@ -313,3 +313,15 @@ Install Oracle Product
 	group 2 ('/app/oracle/oradata/xe/redolog02.log') size 10m reuse
 	user sys identified by password       
 	user system identified by password;    
+
+
+
+    ALTER DATABASE DATAFILE '/app/oracle/oradata/xe/system01.dbf' RESIZE 900M; 
+    ALTER DATABASE DATAFILE '/app/oracle/oradata/xe/system01.dbf' AUTOEXTEND ON MAXSIZE UNLIMITED; 
+    cpexuser/cpublic12#$
+
+
+    exp userid=sysdba/cpublic12#$@xe file='E:\backup\db_backup\full_201907151131.dmp' full=y
+
+    imp userid=system/cpublic12#$@xe file='./full_201907151131.dmp' full=y
+
