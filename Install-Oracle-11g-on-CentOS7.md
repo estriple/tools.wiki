@@ -325,3 +325,7 @@ Install Oracle Product
 
     imp userid=system/cpublic12#$@xe file='./full_201907151131.dmp' full=y
 
+
+
+    vi /app/oracle/product/11.2.0/db_1/network/admin/listener.ora
+    SUBSCRIBE_FOR_NODE_DOWN_EVENT_<listener.ora>=OFF  추가
