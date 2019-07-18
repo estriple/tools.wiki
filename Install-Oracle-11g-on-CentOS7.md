@@ -329,3 +329,9 @@ Install Oracle Product
 
     vi /app/oracle/product/11.2.0/db_1/network/admin/listener.ora
     SUBSCRIBE_FOR_NODE_DOWN_EVENT_<listener.ora>=OFF  추가
+
+
+
+    ~]$ sudo vi /etc/hosts
+    ~]$ sudo systemctl restart systemd-hostnamed
+    ~]$ sudo hostnamectl status
