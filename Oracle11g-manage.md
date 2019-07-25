@@ -10,3 +10,10 @@
     commit;
     shutdown immediate;
     startup;
+
+
+### DB 이관시 import 순서
+
+    [링크](http://www.ideasound.co.kr/index.php/sql-developer-database-copy/)
+    [링크](https://offbyone.tistory.com/162)
+    [링크 : 테이블 생성시 옵션](https://yangyag.tistory.com/151)
